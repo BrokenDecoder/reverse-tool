@@ -1,0 +1,6 @@
+[
+  { "name": "desktop", "width": 1440, "height": 900, "deviceScaleFactor": 1, "locale": "en-US" },
+  { "name": "tablet", "width": 768, "height": 1024, "deviceScaleFactor": 1, "hasTouch": true, "locale": "en-US" },
+  { "name": "phone", "width": 390, "height": 844, "deviceScaleFactor": 2, "hasTouch": true, "isMobile": true, "locale": "en-US" },
+  { "name": "phone-dark", "width": 390, "height": 844, "deviceScaleFactor": 2, "hasTouch": true, "isMobile": true, "colorScheme": "dark", "reducedMotion": "reduce", "locale": "fr-FR" }
+]

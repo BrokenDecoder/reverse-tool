@@ -1,0 +1,50 @@
+{
+  "name": "frontend-mirror-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Content-addressed frontend mirroring, offline replay proxy, AI Rebuild Pack exporter, and visual-diff verifier.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "mcp": "tsx src/mcp-server.ts",
+    "typecheck": "tsc --noEmit",
+    "t0": "node --import tsx --test tests/t0-selftest.test.ts",
+    "test": "node --import tsx --test tests/t0-selftest.test.ts tests/discover.test.ts tests/replay.test.ts tests/pack.test.ts tests/verification.test.ts tests/mcp-server.test.ts",
+    "test:e2e": "node --import tsx --test tests/e2e-*.test.ts tests/gallery.test.ts",
+    "test:coverage-sites": "node --import tsx --test tests/e2e-coverage.test.ts",
+    "test:scroll": "node --import tsx --test tests/e2e-scroll.test.ts",
+    "test:embedded": "node --import tsx --test tests/e2e-embedded-40.test.ts",
+    "test:reconstruct": "node --import tsx --test --test-concurrency=2 tests/reconstruct-*.test.ts tests/e2e-reconstruct*.test.ts",
+    "test:repair": "node --import tsx --test --test-concurrency=1 tests/e2e-campaign-repair.test.ts",
+    "test:fidelity": "node --import tsx --test tests/fidelity-100.test.ts",
+    "test:all": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@jridgewell/trace-mapping": "0.3.31",
+    "@modelcontextprotocol/server": "2.6.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "lightningcss": "1.33.0",
+    "oxc-parser": "0.164.0",
+    "parse5": "8.1.1",
+    "pixelmatch": "8.0.0",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ssim.js": "5.0.1",
+    "wakaru": "^1.20.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/pngjs": "6.0.5",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+
+# Site captures, rebuilt site clones and screenshots stay local.
+# Only the kit's own files are tracked.
+/frontend-mirror-kit/*
+!/frontend-mirror-kit/*.md
+!/frontend-mirror-kit/package.json
+!/frontend-mirror-kit/package-lock.json
+!/frontend-mirror-kit/tsconfig.json
+!/frontend-mirror-kit/profiles.example.json
+!/frontend-mirror-kit/src/
+!/frontend-mirror-kit/tests/
+!/frontend-mirror-kit/templates/
+!/frontend-mirror-kit/bench/
